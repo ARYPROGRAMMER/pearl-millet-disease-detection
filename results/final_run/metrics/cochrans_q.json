@@ -1,0 +1,16 @@
+{
+  "cochrans_q": 356.984984984985,
+  "df": 8,
+  "p_value": 2.9222922918806606e-72,
+  "systems": [
+    "VGG16-FE",
+    "VGG16-FT",
+    "VGG16-SC",
+    "ResNet50-FE",
+    "ResNet50-FT",
+    "ResNet50-SC",
+    "MobileNetV2-FE",
+    "MobileNetV2-FT",
+    "MobileNetV2-SC"
+  ]
+}

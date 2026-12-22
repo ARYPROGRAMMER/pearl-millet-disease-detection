@@ -1,0 +1,10 @@
+experiment,architecture,technique,epochs_mean,best_epoch_mean,train_time_s_mean,train_time_s_std,epoch_time_s_mean,trainable_params,total_train_time_min,cumulative_time_s_mean
+VGG16-FE,VGG16,Feature extraction,13.2,8.2,18.1594,1.2497,1.3275,3589,1.5133,18.1594
+VGG16-FT,VGG16,Fine-tuning,10.2,6.0,15.9311,5.3276,1.5489,7083013,1.3276,34.0905
+VGG16-SC,VGG16,From scratch,25.0,19.4,87.6931,51.8663,3.6435,14718277,7.3078,87.6931
+ResNet50-FE,ResNet50,Feature extraction,14.6,10.6,29.7182,5.7687,1.9318,14341,2.4765,29.7182
+ResNet50-FT,ResNet50,Fine-tuning,10.2,6.2,27.8897,7.2893,2.6368,14967813,2.3241,57.6079
+ResNet50-SC,ResNet50,From scratch,22.8,14.8,148.0583,21.0514,6.5371,23548933,12.3382,148.0583
+MobileNetV2-FE,MobileNetV2,Feature extraction,18.8,17.2,23.5152,2.9727,1.1198,8965,1.9596,23.5152
+MobileNetV2-FT,MobileNetV2,Fine-tuning,12.4,9.0,22.7999,5.3639,1.7804,1672325,1.9,46.3152
+MobileNetV2-SC,MobileNetV2,From scratch,24.0,16.0,136.1332,81.152,5.4251,2232837,11.3444,136.1332

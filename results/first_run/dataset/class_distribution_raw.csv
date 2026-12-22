@@ -1,0 +1,6 @@
+class_name,images,share_%,pathogen,eppo_code,organ
+Healthy,41,14.6,none (healthy),-,Leaf
+Blast,106,37.7,Pyricularia sp.,PYRISP,Leaf
+Leaf blight,9,3.2,Exserohilum rostratum,DRECRO,Leaf
+Downy mildew,30,10.7,Sclerospora graminicola,SCLPGR,Panicle (green ear)
+Smut,95,33.8,Moesziomyces bullatus,MOESBU,Panicle

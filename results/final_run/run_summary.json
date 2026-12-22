@@ -1,0 +1,14 @@
+{
+  "training_minutes_this_session": 0.0001044154167175293,
+  "n_images": 242,
+  "n_classes": 5,
+  "classes": [
+    "Healthy",
+    "Blast",
+    "Leaf blight",
+    "Downy mildew",
+    "Smut"
+  ],
+  "best_single_model": "VGG16-FT",
+  "best_arch_ft": "VGG16"
+}

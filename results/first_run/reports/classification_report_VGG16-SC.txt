@@ -1,0 +1,13 @@
+VGG16 · From scratch (pooled out-of-fold)
+
+              precision    recall  f1-score   support
+
+     Healthy     0.5526    0.8750    0.6774        24
+       Blast     0.9551    0.8095    0.8763       105
+ Leaf blight     0.2000    0.2500    0.2222         8
+Downy mildew     0.8065    0.8333    0.8197        30
+        Smut     0.9468    0.9368    0.9418        95
+
+    accuracy                         0.8473       262
+   macro avg     0.6922    0.7409    0.7075       262
+weighted avg     0.8751    0.8473    0.8554       262

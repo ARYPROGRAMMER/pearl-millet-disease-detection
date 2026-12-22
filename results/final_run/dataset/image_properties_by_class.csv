@@ -1,0 +1,6 @@
+class_name,images,median_width,median_height,min_megapixels,median_megapixels,max_megapixels,median_file_MB,exif_rotated_pct,stored_landscape_pct,displayed_landscape_pct
+Healthy,41,780.0,1040.0,0.81,0.81,0.81,0.06,0.0,0.0,0.0
+Blast,106,3000.0,4000.0,12.0,12.0,12.0,3.49,89.62,89.62,0.0
+Leaf blight,9,2592.0,4000.0,0.81,11.94,12.0,2.61,66.67,66.67,0.0
+Downy mildew,30,768.0,1024.0,0.47,0.79,0.81,0.12,0.0,0.0,0.0
+Smut,95,3000.0,4000.0,0.48,12.0,12.0,2.88,80.0,80.0,0.0

@@ -1,0 +1,256 @@
+{
+  "figures": {
+    "fig01_class_distribution_raw": {
+      "file": "figures/fig01_class_distribution_raw.png",
+      "title": "Raw class distribution",
+      "caption": "Number of images per class in the raw Zenodo archives (before cleaning)."
+    },
+    "fig02_image_properties": {
+      "file": "figures/fig02_image_properties.png",
+      "title": "Image resolution and orientation audit",
+      "caption": "A: image resolution per class (log scale). B: share of images stored as landscape pixels before and after EXIF orientation correction."
+    },
+    "fig03_duplicates_and_conflicts": {
+      "file": "figures/fig03_duplicates_and_conflicts.jpg",
+      "title": "Near-duplicate groups and label conflicts",
+      "caption": "Rows 1-5: the largest groups of near-identical photographs (same specimen). Last row(s): identical images carrying different labels, removed from the study."
+    },
+    "fig04_sample_images": {
+      "file": "figures/fig04_sample_images.jpg",
+      "title": "Sample images per class",
+      "caption": "Six images per class, each from a different specimen group."
+    },
+    "fig05_colour_statistics": {
+      "file": "figures/fig05_colour_statistics.png",
+      "title": "Colour characteristics per class",
+      "caption": "Top: pixel-wise mean of all images of a class. Bottom: distribution of red, green and blue intensities."
+    },
+    "fig06_cv_fold_composition": {
+      "file": "figures/fig06_cv_fold_composition.png",
+      "title": "Cross-validation fold composition",
+      "caption": "Number of test images per class in each outer fold (stratified-group 5-fold CV)."
+    },
+    "fig07_augmentation_examples": {
+      "file": "figures/fig07_augmentation_examples.jpg",
+      "title": "Data augmentation examples",
+      "caption": "Original image and six random augmentations (flip, rotation, zoom, translation, contrast, brightness)."
+    },
+    "fig08_learning_curves_accuracy": {
+      "file": "figures/fig08_learning_curves_accuracy.png",
+      "title": "Learning curves (accuracy)",
+      "caption": "Training and validation accuracy per epoch for fold 1. Early stopping restores the epoch with the lowest validation loss."
+    },
+    "fig09_learning_curves_loss": {
+      "file": "figures/fig09_learning_curves_loss.png",
+      "title": "Learning curves (loss)",
+      "caption": "Training and validation loss per epoch for fold 1. Early stopping restores the epoch with the lowest validation loss."
+    },
+    "fig10_training_time": {
+      "file": "figures/fig10_training_time.png",
+      "title": "Training time per experiment",
+      "caption": "Mean wall-clock training time per fold (\u00b1 SD) and mean number of epochs before early stopping."
+    },
+    "fig11_leaderboard_macro_f1": {
+      "file": "figures/fig11_leaderboard_macro_f1.png",
+      "title": "Leaderboard (macro-F1 with 95% CI)",
+      "caption": "Macro-F1 of every experiment on pooled out-of-fold predictions; whiskers are 95% group-bootstrap confidence intervals."
+    },
+    "fig12_technique_comparison": {
+      "file": "figures/fig12_technique_comparison.png",
+      "title": "Technique \u00d7 architecture comparison",
+      "caption": "Accuracy, balanced accuracy, macro-F1 and MCC (mean \u00b1 SD over 5 folds) for each architecture and training technique."
+    },
+    "fig13_confusion_matrices": {
+      "file": "figures/fig13_confusion_matrices.png",
+      "title": "Confusion matrices (9 experiments)",
+      "caption": "Counts and row-normalised percentages; the diagonal is the per-class recall."
+    },
+    "fig14_per_class_f1_heatmap": {
+      "file": "figures/fig14_per_class_f1_heatmap.png",
+      "title": "Per-class F1 heat-map",
+      "caption": "F1 score of every class for every experiment; darker is better. Leaf blight (smallest class) is the hardest."
+    },
+    "fig15_roc_pr_curves": {
+      "file": "figures/fig15_roc_pr_curves.png",
+      "title": "ROC and precision-recall curves",
+      "caption": "Macro-averaged one-vs-rest ROC curves (top) and micro-averaged precision-recall curves (bottom) per technique."
+    },
+    "fig16_per_class_roc_best": {
+      "file": "figures/fig16_per_class_roc_best.png",
+      "title": "Per-class ROC curves of the best experiment",
+      "caption": "One-vs-rest ROC curve of every class for the best single experiment."
+    },
+    "fig17_reliability_diagrams": {
+      "file": "figures/fig17_reliability_diagrams.png",
+      "title": "Reliability diagrams",
+      "caption": "Observed accuracy per confidence bin; the diagonal is perfect calibration. ECE = expected calibration error."
+    },
+    "fig18_mcnemar_pvalues": {
+      "file": "figures/fig18_mcnemar_pvalues.png",
+      "title": "Pairwise McNemar significance tests",
+      "caption": "Holm-adjusted exact McNemar p-values. Cochran's Q = 85.61 (df = 8, p = 3.61e-15)."
+    },
+    "fig19_efficiency": {
+      "file": "figures/fig19_efficiency.png",
+      "title": "Inference latency and accuracy-efficiency trade-off",
+      "caption": "Median single-image latency on GPU and CPU, and macro-F1 of the fine-tuned models versus CPU latency."
+    },
+    "fig20_scorecard": {
+      "file": "figures/fig20_scorecard.png",
+      "title": "Multi-criteria scorecard",
+      "caption": "Raw values of quality and cost criteria for every experiment; colour encodes the rank within each column."
+    },
+    "fig21_tta_ensemble": {
+      "file": "figures/fig21_tta_ensemble.png",
+      "title": "TTA and ensemble comparison",
+      "caption": "Macro-F1 of the fine-tuned models and their soft-voting ensemble, with and without flip test-time augmentation."
+    },
+    "fig22_gradcam_models": {
+      "file": "figures/fig22_gradcam_models.jpg",
+      "title": "Grad-CAM of the fine-tuned models",
+      "caption": "Original image and Grad-CAM heat-maps of VGG16, ResNet50 and MobileNetV2 (fine-tuning) for a typical correctly classified image of each class."
+    },
+    "fig23_gradcam_techniques": {
+      "file": "figures/fig23_gradcam_techniques.jpg",
+      "title": "Grad-CAM across techniques (MobileNetV2)",
+      "caption": "How the attention of the same architecture changes between feature extraction, fine-tuning and training from scratch."
+    },
+    "fig24_misclassified_examples": {
+      "file": "figures/fig24_misclassified_examples.jpg",
+      "title": "Misclassified examples",
+      "caption": "The most confident misclassifications of the best experiment and the regions that drove the wrong prediction."
+    },
+    "fig25_confidence_histogram": {
+      "file": "figures/fig25_confidence_histogram.png",
+      "title": "Confidence of correct vs wrong predictions",
+      "caption": "Distribution of the top-class probability for correct and incorrect predictions of the best experiment."
+    },
+    "fig26_tsne_imagenet_features": {
+      "file": "figures/fig26_tsne_imagenet_features.png",
+      "title": "t-SNE of ImageNet features",
+      "caption": "Two-dimensional t-SNE projection of the frozen backbone features; silhouette scores measure class separation."
+    }
+  },
+  "tables": {
+    "raw_archives_md5": {
+      "file": "dataset/raw_archives_md5.csv",
+      "title": "Raw archives and MD5 verification"
+    },
+    "class_distribution_raw": {
+      "file": "dataset/class_distribution_raw.csv",
+      "title": "Raw class distribution"
+    },
+    "image_properties_by_class": {
+      "file": "dataset/image_properties_by_class.csv",
+      "title": "Image properties by class"
+    },
+    "dataset_audit_full": {
+      "file": "dataset/dataset_audit_full.csv",
+      "title": "Per-image audit (hashes, status, group)"
+    },
+    "near_duplicate_pairs": {
+      "file": "dataset/near_duplicate_pairs.csv",
+      "title": "Near-duplicate image pairs"
+    },
+    "dataset_cleaning_summary": {
+      "file": "dataset/dataset_cleaning_summary.csv",
+      "title": "Dataset cleaning summary"
+    },
+    "colour_statistics_by_class": {
+      "file": "dataset/colour_statistics_by_class.csv",
+      "title": "Mean colour statistics per class"
+    },
+    "cv_split_composition": {
+      "file": "dataset/cv_split_composition.csv",
+      "title": "Images per class in every fold and subset"
+    },
+    "clean_dataset_index": {
+      "file": "dataset/clean_dataset_index.csv",
+      "title": "Clean dataset index with CV fold assignment"
+    },
+    "architecture_summary": {
+      "file": "metrics/architecture_summary.csv",
+      "title": "Architecture summary (params, MACs, size)"
+    },
+    "training_log_per_fold": {
+      "file": "metrics/training_log_per_fold.csv",
+      "title": "Training log for every experiment and fold"
+    },
+    "training_cost_summary": {
+      "file": "metrics/training_cost_summary.csv",
+      "title": "Training cost per experiment (mean over folds)"
+    },
+    "metrics_all_systems_pooled_oof": {
+      "file": "metrics/metrics_all_systems_pooled_oof.csv",
+      "title": "All metrics, pooled out-of-fold predictions, with 95% group-bootstrap CIs"
+    },
+    "metrics_per_fold": {
+      "file": "metrics/metrics_per_fold.csv",
+      "title": "Metrics per fold"
+    },
+    "metrics_fold_mean_std": {
+      "file": "metrics/metrics_fold_mean_std.csv",
+      "title": "Metrics as mean and SD over folds"
+    },
+    "main_results_table": {
+      "file": "metrics/main_results_table.csv",
+      "title": "Main results: 9 experiments, pooled OOF metrics with CIs"
+    },
+    "main_results_fold_mean_std": {
+      "file": "metrics/main_results_fold_mean_std.csv",
+      "title": "Main results as fold mean \u00b1 SD"
+    },
+    "per_class_metrics_all_systems": {
+      "file": "metrics/per_class_metrics_all_systems.csv",
+      "title": "Per-class metrics for every system"
+    },
+    "per_class_f1_matrix": {
+      "file": "metrics/per_class_f1_matrix.csv",
+      "title": "Per-class F1 matrix"
+    },
+    "calibration_bins": {
+      "file": "metrics/calibration_bins.csv",
+      "title": "Calibration bins for every experiment"
+    },
+    "mcnemar_pairwise": {
+      "file": "metrics/mcnemar_pairwise.csv",
+      "title": "Pairwise exact McNemar tests (Holm-adjusted)"
+    },
+    "efficiency_benchmark": {
+      "file": "metrics/efficiency_benchmark.csv",
+      "title": "Inference efficiency benchmark"
+    },
+    "technique_effect": {
+      "file": "metrics/technique_effect.csv",
+      "title": "Effect of training technique on macro-F1"
+    },
+    "scorecard": {
+      "file": "metrics/scorecard.csv",
+      "title": "Multi-criteria scorecard"
+    },
+    "tta_and_ensemble_results": {
+      "file": "metrics/tta_and_ensemble_results.csv",
+      "title": "Test-time augmentation and ensemble results"
+    },
+    "tta_ensemble_mcnemar": {
+      "file": "metrics/tta_ensemble_mcnemar.csv",
+      "title": "McNemar tests for TTA and ensembling"
+    },
+    "misclassified_MobileNetV2-FT": {
+      "file": "metrics/misclassified_MobileNetV2-FT.csv",
+      "title": "Misclassified images of the best experiment"
+    },
+    "confusion_pairs_all_experiments": {
+      "file": "metrics/confusion_pairs_all_experiments.csv",
+      "title": "Most frequent confusions across experiments"
+    },
+    "hard_examples": {
+      "file": "metrics/hard_examples.csv",
+      "title": "Images misclassified by most experiments"
+    },
+    "silhouette_imagenet_features": {
+      "file": "metrics/silhouette_imagenet_features.csv",
+      "title": "Silhouette scores of frozen ImageNet features"
+    }
+  }
+}

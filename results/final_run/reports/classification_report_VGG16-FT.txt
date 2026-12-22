@@ -1,0 +1,13 @@
+VGG16 · Fine-tuning (pooled out-of-fold)
+
+              precision    recall  f1-score   support
+
+     Healthy     1.0000    0.9583    0.9787        24
+       Blast     0.9560    1.0000    0.9775        87
+ Leaf blight     0.6667    0.3333    0.4444         6
+Downy mildew     1.0000    1.0000    1.0000        30
+        Smut     1.0000    1.0000    1.0000        95
+
+    accuracy                         0.9793       242
+   macro avg     0.9245    0.8583    0.8801       242
+weighted avg     0.9759    0.9793    0.9760       242

@@ -1,0 +1,6 @@
+archive,size_MB,md5_expected,verified
+PESGL_healthy leaves.zip,2.2,94ce9b479fd2a680d8c20afd8bc6912c,✓
+PESGL_SCLPGR_Sclerospora graminicola.zip,3.6,4daab6f7f98aa41be2da4b632aa3658d,✓
+PESGL_DRECRO_exserohilum rostratum.zip,15.7,64ebd5c3fb833a35b4b6c1a2fd26bcaf,✓
+PESGL_MOESBU_smut.zip,230.4,57b2e909ca182a3ce09bfa4f0fa893d6,✓
+PESGL_PYRISP_ Pyricularia sp..zip,367.6,9739e39e63910a3e5fb2386f4f17a64c,✓

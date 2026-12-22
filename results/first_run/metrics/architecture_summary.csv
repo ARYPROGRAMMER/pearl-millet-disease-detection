@@ -1,0 +1,4 @@
+Architecture,Year,Weighted layers,Total params,Backbone feature dim,Trainable params (FE),Trainable params (FT),Trainable params (SC),MACs (G),FLOPs (G),Size float32 (MB),Unfrozen in FT,ImageNet top-1 % (Keras)
+VGG16,2014,14,14719301,512,3589,7083013,14718277,15.347,30.693,58.9,block5 (3 conv layers),71.3
+ResNet50,2015,54,23606149,2048,14341,14967813,23548933,3.856,7.712,94.4,conv5_x (3 bottleneck blocks),74.9
+MobileNetV2,2018,53,2269509,1280,8965,1672325,2232837,0.3,0.599,9.1,block_13-16 + Conv_1,71.3

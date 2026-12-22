@@ -1,0 +1,13 @@
+VGG16 · Feature extraction (pooled out-of-fold)
+
+              precision    recall  f1-score   support
+
+     Healthy     0.9545    0.8750    0.9130        24
+       Blast     0.9667    0.8286    0.8923       105
+ Leaf blight     0.1923    0.6250    0.2941         8
+Downy mildew     1.0000    0.9667    0.9831        30
+        Smut     1.0000    1.0000    1.0000        95
+
+    accuracy                         0.9046       262
+   macro avg     0.8227    0.8590    0.8165       262
+weighted avg     0.9578    0.9046    0.9254       262

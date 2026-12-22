@@ -1,0 +1,13 @@
+ResNet50 · Fine-tuning (pooled out-of-fold)
+
+              precision    recall  f1-score   support
+
+     Healthy     0.9545    0.8750    0.9130        24
+       Blast     0.9364    0.9810    0.9581       105
+ Leaf blight     0.5000    0.3750    0.4286         8
+Downy mildew     1.0000    0.9667    0.9831        30
+        Smut     1.0000    1.0000    1.0000        95
+
+    accuracy                         0.9580       262
+   macro avg     0.8782    0.8395    0.8566       262
+weighted avg     0.9551    0.9580    0.9559       262

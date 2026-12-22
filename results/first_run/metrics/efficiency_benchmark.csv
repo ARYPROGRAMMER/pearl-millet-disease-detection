@@ -1,0 +1,4 @@
+Architecture,Params (M),MACs (G),Weights file (MB),GPU latency b=1 (ms),GPU latency p95 (ms),GPU throughput b=32 (img/s),CPU latency b=1 (ms),CPU latency p95 (ms),Macro-F1 (FT),Macro-F1 (best technique),Training time FE+FT per fold (s)
+VGG16,14.7193,15.347,172.3081,3.719,3.7988,651.965,286.6988,335.9946,0.8532,0.8532,25.5185
+ResNet50,23.6061,3.856,334.4508,8.8368,9.7513,397.7706,117.1083,151.1512,0.8566,0.8641,49.256
+MobileNetV2,2.2695,0.3,36.3118,6.7763,7.3662,754.8842,34.8222,51.1536,0.9109,0.9109,43.0818

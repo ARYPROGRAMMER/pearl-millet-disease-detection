@@ -1,0 +1,13 @@
+MobileNetV2 · Fine-tuning (pooled out-of-fold)
+
+              precision    recall  f1-score   support
+
+     Healthy     1.0000    0.9583    0.9787        24
+       Blast     0.9355    1.0000    0.9667        87
+ Leaf blight     0.0000    0.0000    0.0000         6
+Downy mildew     1.0000    1.0000    1.0000        30
+        Smut     1.0000    1.0000    1.0000        95
+
+    accuracy                         0.9711       242
+   macro avg     0.7871    0.7917    0.7891       242
+weighted avg     0.9520    0.9711    0.9611       242

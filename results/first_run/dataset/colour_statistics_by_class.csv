@@ -1,0 +1,6 @@
+class,mean_R,mean_G,mean_B,mean_saturation
+Healthy,105.4,132.7,30.9,201.0
+Blast,121.9,135.7,91.7,101.1
+Leaf blight,127.6,147.0,91.2,113.8
+Downy mildew,146.1,145.2,133.8,31.8
+Smut,129.0,115.4,86.6,89.9

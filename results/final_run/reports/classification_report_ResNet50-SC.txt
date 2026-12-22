@@ -1,0 +1,13 @@
+ResNet50 · From scratch (pooled out-of-fold)
+
+              precision    recall  f1-score   support
+
+     Healthy     0.6486    1.0000    0.7869        24
+       Blast     0.9815    0.6092    0.7518        87
+ Leaf blight     0.3333    0.1667    0.2222         6
+Downy mildew     0.6774    0.7000    0.6885        30
+        Smut     0.7607    0.9368    0.8396        95
+
+    accuracy                         0.7769       242
+   macro avg     0.6803    0.6825    0.6578       242
+weighted avg     0.8080    0.7769    0.7688       242

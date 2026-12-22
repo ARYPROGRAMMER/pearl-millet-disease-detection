@@ -1,0 +1,14 @@
+{
+  "training_minutes_this_session": 39.73475862344106,
+  "n_images": 262,
+  "n_classes": 5,
+  "classes": [
+    "Healthy",
+    "Blast",
+    "Leaf blight",
+    "Downy mildew",
+    "Smut"
+  ],
+  "best_single_model": "MobileNetV2-FT",
+  "best_arch_ft": "MobileNetV2"
+}

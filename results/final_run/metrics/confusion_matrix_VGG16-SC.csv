@@ -1,0 +1,6 @@
+,pred Healthy,pred Blast,pred Leaf blight,pred Downy mildew,pred Smut
+true Healthy,15,0,2,0,7
+true Blast,1,33,2,0,51
+true Leaf blight,0,0,1,0,5
+true Downy mildew,0,5,0,11,14
+true Smut,0,0,0,0,95

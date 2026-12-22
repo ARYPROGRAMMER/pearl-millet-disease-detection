@@ -1,0 +1,15 @@
+true,predicted,errors,experiments
+Blast,Leaf blight,38,9
+Leaf blight,Blast,33,9
+Healthy,Leaf blight,21,8
+Blast,Healthy,21,4
+Smut,Downy mildew,16,3
+Downy mildew,Smut,9,3
+Leaf blight,Healthy,8,5
+Smut,Blast,6,3
+Healthy,Blast,4,2
+Blast,Downy mildew,3,2
+Downy mildew,Blast,2,2
+Downy mildew,Healthy,2,2
+Downy mildew,Leaf blight,1,1
+Leaf blight,Downy mildew,1,1

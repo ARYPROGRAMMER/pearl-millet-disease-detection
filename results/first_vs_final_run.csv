@@ -1,0 +1,10 @@
+model,accuracy_first,macro_f1_first,leaf_blight_found_first,accuracy_final,macro_f1_final,leaf_blight_found_final
+VGG16-FE,0.9132,0.8245,5,0.938,0.805,2
+VGG16-FT,0.9545,0.8615,4,0.9793,0.8801,2
+VGG16-SC,0.8926,0.7611,2,0.6405,0.5416,1
+ResNet50-FE,0.9669,0.8816,3,0.9669,0.829,1
+ResNet50-FT,0.9628,0.8713,3,0.9669,0.826,1
+ResNet50-SC,0.9298,0.8092,2,0.7769,0.6578,1
+MobileNetV2-FE,0.9669,0.8847,4,0.9711,0.8302,1
+MobileNetV2-FT,0.9835,0.9346,4,0.9711,0.7891,0
+MobileNetV2-SC,0.8967,0.7827,3,0.8388,0.6653,1

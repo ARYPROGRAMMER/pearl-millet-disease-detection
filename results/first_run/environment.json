@@ -1,0 +1,19 @@
+{
+  "Python": "3.13.16",
+  "TensorFlow": "2.21.0",
+  "Keras": "3.13.2",
+  "NumPy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "SciPy": "1.16.3",
+  "Matplotlib": "3.10.0",
+  "Pillow": "11.3.0",
+  "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "CPU cores": 2,
+  "RAM (GB)": 13.6,
+  "GPU": "Tesla T4",
+  "GPU compute capability": "(7, 5)",
+  "Google Colab": true,
+  "Run started": "2026-11-17T17:26:13",
+  "Run finished": "2026-11-17T18:15:30"
+}

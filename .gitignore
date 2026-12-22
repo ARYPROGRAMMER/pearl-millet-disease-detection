@@ -1,0 +1,31 @@
+# dataset (download it from Zenodo, see data/README.md)
+data/*
+!data/README.md
+*.zip
+
+# made while running the notebook
+work/
+cache/
+logs/
+models/
+*.keras
+*.h5
+*.pkl
+
+# python and jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# reports and slides are not kept here
+*.docx
+*.pptx
+~$*
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

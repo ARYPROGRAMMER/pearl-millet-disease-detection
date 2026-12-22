@@ -1,0 +1,7 @@
+class_name,raw images,exact duplicates removed,label conflicts removed,clean images,independent specimen groups,clean share %
+Healthy,41,17,0,24,23,9.2
+Blast,106,0,1,105,78,40.1
+Leaf blight,9,0,1,8,8,3.1
+Downy mildew,30,0,0,30,19,11.5
+Smut,95,0,0,95,50,36.3
+Total,281,17,2,262,178,100.0
