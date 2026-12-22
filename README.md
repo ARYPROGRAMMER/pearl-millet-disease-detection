@@ -5,7 +5,7 @@ Identifying pearl millet (bajra) diseases from photographs using VGG16, ResNet50
 This is my 7th semester minor project at IIIT Ranchi.
 
 **Arya Pratap Singh** (2023UG1104), Computer Science and Engineering
-**Supervisors:** Dr. Kirti Kumari and Priya Mukherjee
+**Supervisors:** Dr. Kirti Kumari (Assistant Professor) and Priya Mukherjee (Research Scholar)
 
 ![Grad-CAM maps of the three networks](results/final_run/figures/fig22_gradcam_models.jpg)
 
@@ -80,7 +80,7 @@ The images are not included because they are about 620 MB. The notebook download
 
 ### Google Colab
 
-1. Open [pearl_millet_final.ipynb in Colab](https://colab.research.google.com/github/ARYPROGRAMMER/pearl-millet-disease-detection/blob/main/notebooks/pearl_millet_final.ipynb).
+1. Open [pearl_millet_final.ipynb in Colab](https://colab.research.google.com/github/ARYPROGRAMMER/pearl-millet-disease-detection/blob/master/notebooks/pearl_millet_final.ipynb).
 2. Select a GPU in *Runtime > Change runtime type*.
 3. Click *Run all*.
 
